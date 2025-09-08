@@ -1,0 +1,145 @@
+body,html{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+::selection {
+    background: pink;
+    color: black;
+  }
+  
+*{
+    background-color: black;
+    color: white;
+}
+.fs-8{
+    font-size: 10px;
+}
+.w-20{
+    width: 20%;
+}
+.h-20{
+    height: 20%;
+}
+.w-30{
+    width: 30%;
+}
+.w-60{
+    width: 60%;
+}
+.w-80{
+    width: 80%;
+}
+.dvh-100{
+    height: 100dvh;
+}
+.logo-text{
+    width: 100px;
+}
+.custom-gap{
+    gap:3vh;
+    font-size:20px;
+
+} 
+.bi{
+    margin-right: 15px;
+    font-size:25px;
+}
+.profile{
+    width: 30px;
+    height: 30px;
+}
+.profile-pic{
+    width: 150px;
+    height: 150px;
+}
+.pic{
+    width: 75px;
+    height: 75px;
+}
+.input::placeholder{
+    color: white;
+}
+
+/* .post_image{
+    width: 480px;
+     height: 480px; 
+} */
+.story_profile{
+    width: 80px;
+    height: 80px;
+}
+.plus{
+    height: 25px;
+}
+.size{
+    font-size: small;
+}
+.story::-webkit-scrollbar{
+    width: 0;
+}
+.bord{
+    width: fit-content;
+    padding: 2px; 
+    background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+    border-radius: 5px; 
+}
+.bord img{
+    display: block;
+    /* border-radius: 10px; */
+    padding: 2px;
+}
+.fs-7{
+    font-size: 10px;
+}
+.st{
+    position:absolute;
+    top:0;
+    left : 0;
+    background-color : rgba(0, 0, 0, 0);
+    color: white;
+    padding: 2px 6px;
+    /* borderRadius: 4px;
+    zIndex: 10, */
+}
+.sp{
+    background-color : rgba(0, 0, 0, 0) !important;
+}
+.left-arrow {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+}
+.right-arrow {
+    position: absolute;
+    top: 50%;
+    left: 85%;
+}
+.popupStyle{
+    position: fixed;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+    background-color: rgba(255, 255, 255, 0.7);
+    z-index: 1000;
+    padding: 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 15px;
+    overflow-y: auto;
+    max-height: 100%;
+}
+.popupStyle::-webkit-scrollbar{
+    height: 0;
+}
+.bg{
+    background-color: rgba(255, 255, 255, 0.7);
+}
+.closeBtnStyle{
+    position: absolute;
+    top: 20px;
+    right:20px;
+    cursor: pointer;
+    /* border-radius: 5px; */
+}
